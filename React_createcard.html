@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./template.css">
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+</head>
+<body>
+    <div class="reacttemplate" id="reactid"></div>
+        <script>
+          
+
+        let imgElementObject = React.createElement("img", {
+          src: "./professional-ui-developer.jpg",
+          width: "70%",
+          height: "250px",
+        })
+
+        let h2ElementObject = React.createElement("h2",null, "Sourav Patel");
+        let pElementObject = React.createElement("p",null, "Sourav is a React Developer, He knows how to create Frontend App");
+        
+        let imgteamElementObject = React.createElement("img", {
+          src: "./UITeam.jpg",
+          width: "70%",
+          height: "250px",
+        })
+        let h3ElementObject = React.createElement("h3",null, "Meet UI team");
+        
+        let arry = [imgElementObject,h2ElementObject, pElementObject ,imgteamElementObject,h3ElementObject ]
+        let arryTeam = [imgteamElementObject,h3ElementObject ]
+
+       let divElementObject = React.createElement("div", { id: "card" }, arry);
+
+      ReactDOM.render(divElementObject, document.getElementById("reactid"));
+        </script>
+
+        
+</body>
+</html>
